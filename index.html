@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ठाकरे आदिवासी आश्रम शाळा | निवासी आदिवासी विद्यालय</title>
+  <meta
+    name="description"
+    content="ठाकरे आदिवासी आश्रम शाळा — ग्रामीण व आदिवासी विद्यार्थ्यांसाठी सुरक्षित निवासी शिक्षण, वसतिगृह, प्रवेश कागदपत्रे, सूचना फलक आणि संपर्क माहिती."
+  />
+  <meta name="theme-color" content="#1B4332" />
+
+  <!-- Preconnect for Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link" id="skip-link">मुख्य मजकुराकडे जा</a>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Thakre Aadiwasi Aashram Shala Home">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="36" height="36" fill="none">
+            <rect width="36" height="36" rx="8" fill="#1B4332" />
+            <path d="M18 7L7 15v2h22v-2L18 7z" fill="#FAF9F6" />
+            <path d="M11 19v9M18 19v9M25 19v9" stroke="#FAF9F6" stroke-width="2.2" stroke-linecap="round" />
+            <path d="M8 29h20" stroke="#C85A17" stroke-width="2.5" stroke-linecap="round" />
+            <circle cx="18" cy="12.8" r="1.8" fill="#C85A17" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" id="header-school-name">ठाकरे आदिवासी आश्रम शाळा</span>
+          <span class="brand-sub" id="header-school-tagline">निवासी सह-शिक्षण आदिवासी आश्रम शाळा</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <!-- Persistent Language Toggle -->
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn is-active" data-lang="mr" aria-pressed="true">मराठी</button>
+          <span class="lang-divider" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">English</button>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="मेनू उघडा किंवा बंद करा"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#home" data-nav="home">मुख्यपृष्ठ</a>
+        <a href="#about" data-nav="about">आमच्याबद्दल</a>
+        <a href="#academics" data-nav="academics">शिक्षण व वसतिगृह</a>
+        <a href="#admissions" data-nav="admissions">प्रवेश व कागदपत्रे</a>
+        <a href="#notices" data-nav="notices">सूचना व गॅलरी</a>
+        <a href="#contact" data-nav="contact">अनुपालन व संपर्क</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Print-only Institutional Letterhead -->
+    <div class="print-letterhead" aria-hidden="true">
+      <h1 id="print-school-name">ठाकरे आदिवासी आश्रम शाळा</h1>
+      <p id="print-school-address"></p>
+      <hr />
+    </div>
+
+    <!-- 1. HOME / HERO -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <span class="badge" id="hero-badge"></span>
+            <h1 class="hero-title" id="hero-title">ठाकरे आदिवासी आश्रम शाळा</h1>
+            <p class="hero-mission" id="hero-mission"></p>
+            <div class="hero-ctas">
+              <a href="#admissions" class="btn btn-primary" id="hero-cta-primary"></a>
+              <a href="#contact" class="btn btn-secondary" id="hero-cta-secondary"></a>
+            </div>
+          </div>
+
+          <aside class="hero-notice-card" aria-labelledby="hero-latest-notices-title">
+            <div class="card-header-row">
+              <h2 id="hero-latest-notices-title" class="card-title"></h2>
+              <a href="#notices" class="text-link" id="hero-view-all-notices"></a>
+            </div>
+            <ul class="mini-notice-list" id="hero-notice-list"></ul>
+            <div class="fb-box">
+              <p class="fb-note" id="hero-fb-note"></p>
+              <a
+                href="https://www.facebook.com/p/Thakre-Aadiwasi-Aashram-Shala-100080914653654/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-accent btn-full"
+                id="hero-fb-cta"
+              ></a>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Quick-glance info strip -->
+        <div class="quick-strip" id="quick-strip" aria-label="Quick school details"></div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT & TRUST -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="kicker" id="about-kicker"></span>
+          <h2 id="about-title"></h2>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <h3 id="about-history-title"></h3>
+            <p id="about-history"></p>
+
+            <div class="sub-block">
+              <h4 id="about-vision-title"></h4>
+              <p id="about-vision"></p>
+            </div>
+
+            <div class="sub-block">
+              <h4 id="about-mission-title"></h4>
+              <ul class="clean-list" id="about-mission-list"></ul>
+            </div>
+          </article>
+
+          <article class="card card-tinted">
+            <h3 id="about-principal-title"></h3>
+            <blockquote class="principal-quote" id="about-principal-message"></blockquote>
+            <div class="principal-meta">
+              <strong id="about-principal-name"></strong>
+              <span id="about-principal-role"></span>
+            </div>
+          </article>
+        </div>
+
+        <div class="grid-2 section-gap">
+          <article class="card">
+            <h3 id="about-trust-title"></h3>
+            <dl class="info-dl" id="about-trust-list"></dl>
+          </article>
+
+          <article class="card affiliation-card">
+            <h3 id="about-affiliation-title"></h3>
+            <dl class="info-dl" id="about-affiliation-list"></dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ACADEMICS & HOSTEL LIFE -->
+    <section id="academics" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <span class="kicker" id="academics-kicker"></span>
+          <h2 id="academics-title"></h2>
+        </div>
+
+        <article class="card">
+          <h3 id="academics-overview-title"></h3>
+          <p id="academics-overview-text"></p>
+        </article>
+
+        <div class="grid-2 section-gap">
+          <article class="card">
+            <h3 id="hostel-rules-title"></h3>
+            <ul class="clean-list" id="hostel-rules-list"></ul>
+
+            <div class="sub-block">
+              <h4 id="warden-title"></h4>
+              <div class="warden-grid" id="warden-list"></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3 id="routine-title"></h3>
+            <p class="muted small-text" id="routine-note"></p>
+            <ol class="timeline" id="routine-list"></ol>
+          </article>
+        </div>
+
+        <div class="grid-3 section-gap" id="welfare-cards"></div>
+      </div>
+    </section>
+
+    <!-- 4. ADMISSIONS & DOCUMENTS -->
+    <section id="admissions" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="kicker" id="admissions-kicker"></span>
+          <h2 id="admissions-title"></h2>
+        </div>
+
+        <article class="card">
+          <h3 id="admissions-eligibility-title"></h3>
+          <p id="admissions-eligibility-text"></p>
+          <div class="steps-grid" id="admissions-steps"></div>
+        </article>
+
+        <div class="grid-2 section-gap">
+          <!-- Printable Interactive Document Checklist -->
+          <article class="card printable-area" id="checklist-card">
+            <div class="card-header-row wrap">
+              <div>
+                <h3 id="checklist-title"></h3>
+                <p class="muted small-text" id="checklist-subtitle"></p>
+              </div>
+              <div class="btn-group no-print">
+                <button type="button" class="btn btn-primary btn-sm" id="print-checklist-btn"></button>
+                <button type="button" class="btn btn-outline btn-sm" id="reset-checklist-btn"></button>
+              </div>
+            </div>
+
+            <div class="checklist-status no-print">
+              <span id="checklist-progress-label"></span>
+              <strong id="checklist-progress-count">0 / 0</strong>
+            </div>
+
+            <ul class="checklist" id="admissions-checklist"></ul>
+          </article>
+
+          <!-- Guardian Visiting & Pickup Hours -->
+          <article class="card card-accent-border">
+            <h3 id="visiting-title"></h3>
+            <p class="muted" id="visiting-note"></p>
+            <dl class="info-dl" id="visiting-list"></dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. NOTICES & GALLERY -->
+    <section id="notices" class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <span class="kicker" id="notices-kicker"></span>
+          <h2 id="notices-title"></h2>
+        </div>
+
+        <div class="toolbar no-print">
+          <div class="filter-bar" id="notice-filters" role="group" aria-label="Filter notices by category"></div>
+          <button type="button" class="btn btn-outline btn-sm" id="print-board-btn"></button>
+        </div>
+
+        <div class="notices-grid printable-area" id="notices-list"></div>
+
+        <!-- Gallery -->
+        <div class="gallery-section">
+          <div class="card-header-row wrap">
+            <div>
+              <h3 id="gallery-title"></h3>
+              <p class="muted" id="gallery-subtitle"></p>
+            </div>
+            <a
+              href="https://www.facebook.com/p/Thakre-Aadiwasi-Aashram-Shala-100080914653654/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-accent btn-sm"
+              id="gallery-fb-cta"
+            ></a>
+          </div>
+          <div class="gallery-grid" id="gallery-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. DISCLOSURES & CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="kicker" id="contact-kicker"></span>
+          <h2 id="contact-title"></h2>
+        </div>
+
+        <div class="card">
+          <h3 id="disclosures-title"></h3>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th id="disclosure-th-item"></th>
+                  <th id="disclosure-th-value"></th>
+                </tr>
+              </thead>
+              <tbody id="disclosures-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="grid-2 section-gap">
+          <article class="card">
+            <h3 id="contact-card-title"></h3>
+            <div class="contact-block">
+              <span class="label-sm" id="contact-address-label"></span>
+              <p id="contact-address"></p>
+            </div>
+            <div class="contact-block">
+              <span class="label-sm" id="contact-landmark-label"></span>
+              <p id="contact-landmark"></p>
+            </div>
+            <div class="contact-block">
+              <span class="label-sm" id="contact-hours-label"></span>
+              <p id="contact-hours"></p>
+            </div>
+
+            <div class="contact-actions">
+              <a href="tel:+910000000000" class="btn btn-primary" id="contact-phone-primary"></a>
+              <a href="tel:+910000000001" class="btn btn-outline" id="contact-phone-secondary"></a>
+              <a
+                href="https://wa.me/910000000000"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-whatsapp"
+                id="contact-whatsapp-btn"
+              ></a>
+            </div>
+          </article>
+
+          <article class="card map-card">
+            <h3 id="map-title"></h3>
+            <p class="muted small-text" id="map-description"></p>
+            <div class="map-placeholder" id="map-container">
+              <div class="map-placeholder-inner">
+                <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#1B4332" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <div class="btn-group">
+                  <button type="button" class="btn btn-primary btn-sm" id="load-map-btn"></button>
+                  <a
+                    href="https://www.google.com/maps"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-outline btn-sm"
+                    id="open-external-map-btn"
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong id="footer-school-name">ठाकरे आदिवासी आश्रम शाळा</strong>
+        <p id="footer-tagline" class="footer-sub"></p>
+      </div>
+      <div class="footer-links">
+        <a href="#admissions" id="footer-link-admissions"></a>
+        <a href="#notices" id="footer-link-notices"></a>
+        <a
+          href="https://www.facebook.com/p/Thakre-Aadiwasi-Aashram-Shala-100080914653654/"
+          target="_blank"
+          rel="noopener noreferrer"
+          id="footer-link-facebook"
+        >Facebook</a>
+      </div>
+      <p class="footer-copy" id="footer-copyright"></p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
