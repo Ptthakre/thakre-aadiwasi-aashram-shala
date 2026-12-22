@@ -1,0 +1,553 @@
+{
+  "meta": {
+    "schoolName": {
+      "mr": "ठाकरे आदिवासी आश्रम शाळा",
+      "en": "Thakre Aadiwasi Aashram Shala"
+    },
+    "tagline": {
+      "mr": "निवासी सह-शिक्षण आदिवासी आश्रम शाळा",
+      "en": "Residential Co-Educational Tribal Ashram School"
+    },
+    "facebookUrl": "https://www.facebook.com/p/Thakre-Aadiwasi-Aashram-Shala-100080914653654/",
+    "siteTitle": {
+      "mr": "ठाकरे आदिवासी आश्रम शाळा | निवासी आदिवासी विद्यालय",
+      "en": "Thakre Aadiwasi Aashram Shala | Residential Tribal School"
+    },
+    "siteDescription": {
+      "mr": "ठाकरे आदिवासी आश्रम शाळा — ग्रामीण व आदिवासी विद्यार्थ्यांसाठी सुरक्षित निवासी शिक्षण, वसतिगृह, प्रवेश कागदपत्रे, सूचना फलक आणि संपर्क माहिती.",
+      "en": "Thakre Aadiwasi Aashram Shala — residential tribal education, hostel welfare, admissions document checklist, notice board, and contact information."
+    },
+    "copyright": {
+      "mr": "© 2026 ठाकरे आदिवासी आश्रम शाळा. सर्व हक्क राखीव.",
+      "en": "© 2026 Thakre Aadiwasi Aashram Shala. All rights reserved."
+    }
+  },
+  "nav": {
+    "home": { "mr": "मुख्यपृष्ठ", "en": "Home" },
+    "about": { "mr": "आमच्याबद्दल", "en": "About & Trust" },
+    "academics": { "mr": "शिक्षण व वसतिगृह", "en": "Academics & Hostel" },
+    "admissions": { "mr": "प्रवेश व कागदपत्रे", "en": "Admissions" },
+    "notices": { "mr": "सूचना व गॅलरी", "en": "Notices & Gallery" },
+    "contact": { "mr": "अनुपालन व संपर्क", "en": "Disclosures & Contact" },
+    "skipToContent": { "mr": "मुख्य मजकुराकडे जा", "en": "Skip to main content" },
+    "menuToggle": { "mr": "मेनू उघडा किंवा बंद करा", "en": "Toggle navigation menu" }
+  },
+  "hero": {
+    "badge": {
+      "mr": "निवासी सह-शिक्षण संस्था • मराठी माध्यम",
+      "en": "Residential Co-Ed Institution • Marathi Medium"
+    },
+    "mission": {
+      "mr": "आदिवासी व ग्रामीण भागातील विद्यार्थ्यांना सुरक्षित निवासी वातावरणात दर्जेदार शालेय शिक्षण, पौष्टिक आहार आणि सर्वांगीण विकास देणारी विश्वासू शैक्षणिक संस्था.",
+      "en": "A trusted residential school providing quality education, nutritious meals, and holistic development for tribal and rural students in a safe, supportive environment."
+    },
+    "ctaPrimary": {
+      "mr": "प्रवेश व कागदपत्रे",
+      "en": "Admissions & Documents"
+    },
+    "ctaSecondary": {
+      "mr": "संपर्क व भेट वेळ",
+      "en": "Contact & Visiting Hours"
+    },
+    "quickFacts": [
+      {
+        "label": { "mr": "वर्ग / इयत्ता", "en": "Grades Offered" },
+        "value": { "mr": "[PLACEHOLDER: इ. 1 ली ते 10 वी]", "en": "[PLACEHOLDER: Grades 1 to 10]" }
+      },
+      {
+        "label": { "mr": "शिक्षण माध्यम", "en": "Medium" },
+        "value": { "mr": "मराठी माध्यम", "en": "Marathi Medium" }
+      },
+      {
+        "label": { "mr": "निवासी सुविधा", "en": "Residential Facility" },
+        "value": { "mr": "वसतिगृह व भोजन व्यवस्था (मुले व मुली)", "en": "Hostel & Mess (Boys & Girls)" }
+      },
+      {
+        "label": { "mr": "पालक भेट वेळ", "en": "Visiting Hours" },
+        "value": { "mr": "[PLACEHOLDER: रविवार स. 10:00 ते दु. 2:00]", "en": "[PLACEHOLDER: Sunday 10:00 AM – 2:00 PM]" }
+      }
+    ],
+    "latestNoticesTitle": {
+      "mr": "ताज्या सूचना",
+      "en": "Latest Notices"
+    },
+    "viewAllNotices": {
+      "mr": "सर्व सूचना पहा",
+      "en": "View all notices"
+    },
+    "facebookCta": {
+      "mr": "अधिकृत फेसबुक पेज पहा",
+      "en": "Visit Official Facebook Page"
+    },
+    "facebookNote": {
+      "mr": "दैनंदिन उपक्रम, सण-समारंभ आणि ताज्या छायाचित्रांसाठी आमच्या अधिकृत फेसबुक पेजला भेट द्या.",
+      "en": "Follow our official Facebook page for daily school activities, events, and latest photo albums."
+    }
+  },
+  "about": {
+    "kicker": { "mr": "संस्थेची ओळख", "en": "Institution Overview" },
+    "title": { "mr": "आमच्याबद्दल व ट्रस्ट", "en": "About & Trust" },
+    "historyTitle": { "mr": "शाळेचा इतिहास व उद्दिष्ट", "en": "School History & Mission" },
+    "history": {
+      "mr": "[PLACEHOLDER: स्थापना वर्ष, शाळेची पार्श्वभूमी आणि स्थानिक आदिवासी समाजातील विद्यार्थ्यांसाठी संस्थेने केलेल्या शैक्षणिक कार्याचा संक्षिप्त इतिहास येथे लिहा.]",
+      "en": "[PLACEHOLDER: Add the founding year, background, and a brief history of the school's educational service to tribal and rural communities in this region.]"
+    },
+    "visionTitle": { "mr": "ध्येय (Vision)", "en": "Vision" },
+    "vision": {
+      "mr": "प्रत्येक आदिवासी व ग्रामीण विद्यार्थ्याला आत्मविश्वास, सुसंस्कार आणि दर्जेदार शिक्षणाच्या माध्यमातून स्वावलंबी व जबाबदार नागरिक घडविणे.",
+      "en": "To empower every tribal and rural student through quality education, values, and residential care to grow into confident, self-reliant, and responsible citizens."
+    },
+    "missionTitle": { "mr": "उद्दिष्टे (Mission)", "en": "Mission" },
+    "missionItems": [
+      {
+        "mr": "सुरक्षित, स्वच्छ आणि शिस्तबद्ध निवासी वातावरणात मोफत/शासकीय मार्गदर्शनानुसार शिक्षण देणे.",
+        "en": "Provide safe, clean, and disciplined residential schooling aligned with government welfare guidelines."
+      },
+      {
+        "mr": "शिक्षणासोबतच क्रीडा, सांस्कृतिक उपक्रम आणि आरोग्य जाणीव यांना प्रोत्साहन देणे.",
+        "en": "Encourage sports, cultural activities, life skills, and preventive health awareness alongside academics."
+      },
+      {
+        "mr": "पालकांशी पारदर्शक संवाद ठेवून प्रत्येक विद्यार्थ्याची शैक्षणिक व वैयक्तिक प्रगती साधणे.",
+        "en": "Maintain transparent communication with parents and guardians to support every child's academic progress."
+      }
+    ],
+    "principalTitle": { "mr": "मुख्याध्यापक / प्राचार्य संदेश", "en": "Headmaster / Principal Message" },
+    "principalName": { "mr": "[PLACEHOLDER: मुख्याध्यापकांचे नाव]", "en": "[PLACEHOLDER: Headmaster / Principal Name]" },
+    "principalRole": { "mr": "मुख्याध्यापक, ठाकरे आदिवासी आश्रम शाळा", "en": "Headmaster, Thakre Aadiwasi Aashram Shala" },
+    "principalMessage": {
+      "mr": "[PLACEHOLDER: विद्यार्थ्यांना, पालकांना आणि समाजाला उद्देशून मुख्याध्यापकांचा 4–5 ओळींचा स्वागत व मार्गदर्शन संदेश येथे जोडा.]",
+      "en": "[PLACEHOLDER: Add a 4–5 line welcoming message from the Headmaster addressing students, parents, and the community.]"
+    },
+    "trustTitle": { "mr": "ट्रस्ट व व्यवस्थापन माहिती", "en": "Trust & Management Overview" },
+    "trustDetails": [
+      {
+        "label": { "mr": "संस्था / ट्रस्टचे नाव", "en": "Trust / Society Name" },
+        "value": { "mr": "[PLACEHOLDER: ट्रस्ट / संस्थेचे पूर्ण अधिकृत नाव]", "en": "[PLACEHOLDER: Full Registered Trust / Society Name]" }
+      },
+      {
+        "label": { "mr": "ट्रस्ट नोंदणी क्रमांक", "en": "Trust Registration No." },
+        "value": { "mr": "[PLACEHOLDER: F-XXXXX / नोंदणी वर्ष]", "en": "[PLACEHOLDER: F-XXXXX / Year]" }
+      },
+      {
+        "label": { "mr": "अध्यक्ष / सचिव", "en": "President / Secretary" },
+        "value": { "mr": "[PLACEHOLDER: अध्यक्ष व सचिवांची नावे]", "en": "[PLACEHOLDER: President & Secretary Names]" }
+      },
+      {
+        "label": { "mr": "शाळा व्यवस्थापन समिती (SMC)", "en": "School Management Committee (SMC)" },
+        "value": { "mr": "[PLACEHOLDER: SMC अध्यक्ष व पालक प्रतिनिधींची संख्या]", "en": "[PLACEHOLDER: SMC Chairperson & Parent Representatives]" }
+      }
+    ],
+    "affiliationTitle": { "mr": "शासकीय मान्यता व UDISE तपशील", "en": "Recognition & UDISE Card" },
+    "affiliationItems": [
+      {
+        "label": { "mr": "UDISE कोड", "en": "UDISE Code" },
+        "value": { "mr": "[PLACEHOLDER: 27XXXXXXXXX]", "en": "[PLACEHOLDER: 27XXXXXXXXX]" }
+      },
+      {
+        "label": { "mr": "मंडळ / संलग्नता", "en": "Board / Affiliation" },
+        "value": { "mr": "[PLACEHOLDER: महाराष्ट्र राज्य माध्यमिक व उच्च माध्यमिक शिक्षण मंडळ]", "en": "[PLACEHOLDER: Maharashtra State Board / Tribal Dev. Dept.]" }
+      },
+      {
+        "label": { "mr": "शाळा सांकेतांक / अनुदान प्रकार", "en": "School Index / Grant Status" },
+        "value": { "mr": "[PLACEHOLDER: अनुदानित / मान्यताप्राप्त आश्रम शाळा]", "en": "[PLACEHOLDER: Aided / Recognized Ashram School]" }
+      },
+      {
+        "label": { "mr": "प्रकल्प कार्यालय", "en": "Project Office (ITDP)" },
+        "value": { "mr": "[PLACEHOLDER: एकात्मिक आदिवासी विकास प्रकल्प कार्यालय]", "en": "[PLACEHOLDER: Integrated Tribal Development Project Office]" }
+      }
+    ]
+  },
+  "academics": {
+    "kicker": { "mr": "शिक्षण, शिस्त व कल्याण", "en": "Learning, Care & Welfare" },
+    "title": { "mr": "शिक्षण व वसतिगृह जीवन", "en": "Academics & Hostel Life" },
+    "overviewTitle": { "mr": "शैक्षणिक आढावा", "en": "Academic Overview" },
+    "overviewText": {
+      "mr": "आमची शाळा मराठी माध्यमातून राज्य शासनाच्या अभ्यासक्रमानुसार शिक्षण देते. भाषा, गणित, विज्ञान, सामाजिक शास्त्रे यांसोबतच वाचन, लेखन आणि स्पर्धा परीक्षांसाठी पायाभूत तयारी करून घेतली जाते. वर्ग श्रेणी: [PLACEHOLDER: इ. 1 ली ते 10 वी].",
+      "en": "The school delivers the state curriculum in Marathi medium, focusing on strong fundamentals in languages, mathematics, science, and social studies alongside reading, writing, and scholarship exam preparation. Classes offered: [PLACEHOLDER: Grades 1 to 10]."
+    },
+    "hostelRulesTitle": { "mr": "वसतिगृह व शिस्त नियम (मुले व मुली)", "en": "Boys' & Girls' Hostel Rules" },
+    "hostelRules": [
+      {
+        "mr": "मुलांसाठी आणि मुलींसाठी स्वतंत्र व सुरक्षित निवास व्यवस्था.",
+        "en": "Separate, secure dormitory blocks for boys and girls."
+      },
+      {
+        "mr": "अधिकृत परवानगी व नोंदवहीतील स्वाक्षरीशिवाय कोणत्याही विद्यार्थ्यास बाहेर पाठवले जात नाही.",
+        "en": "No student leaves the campus without authorized gate pass and guardian register sign-out."
+      },
+      {
+        "mr": "नियमित अभ्यासाची वेळ, वैयक्तिक स्वच्छता आणि शालेय गणवेश अनिवार्य आहे.",
+        "en": "Daily supervised study hours, personal hygiene, and uniform guidelines are mandatory."
+      },
+      {
+        "mr": "मोबाईल फोन व मौल्यवान वस्तू वसतिगृहात आणण्यास सक्त मनाई आहे.",
+        "en": "Personal mobile phones and valuables are strictly prohibited in the hostel."
+      }
+    ],
+    "wardenTitle": { "mr": "वसतिगृह अधीक्षक संपर्क", "en": "Warden Contacts" },
+    "wardens": [
+      {
+        "role": { "mr": "मुलांचे वसतिगृह अधीक्षक", "en": "Boys' Hostel Warden" },
+        "name": { "mr": "[PLACEHOLDER: अधीक्षकांचे नाव]", "en": "[PLACEHOLDER: Warden Name]" },
+        "phone": "[PLACEHOLDER: +91 XXXXX XXXXX]"
+      },
+      {
+        "role": { "mr": "मुलींचे वसतिगृह अधीक्षिका", "en": "Girls' Hostel Warden" },
+        "name": { "mr": "[PLACEHOLDER: अधीक्षिकांचे नाव]", "en": "[PLACEHOLDER: Warden Name]" },
+        "phone": "[PLACEHOLDER: +91 XXXXX XXXXX]"
+      }
+    ],
+    "routineTitle": { "mr": "दैनंदिन वेळापत्रक", "en": "Daily Routine Timeline" },
+    "routineNote": {
+      "mr": "टीप: ऋतू व परीक्षेच्या कालावधीनुसार वेळांमध्ये किरकोळ बदल होऊ शकतात.",
+      "en": "Note: Minor timings may adjust seasonally or during examination periods."
+    },
+    "routine": [
+      {
+        "time": "05:30 AM",
+        "title": { "mr": "जाग व प्रातर्विधी", "en": "Wake-up & Morning Freshen Up" },
+        "detail": { "mr": "स्वच्छता, व्यायाम आणि दिवसाची तयारी", "en": "Hygiene, light exercise, and getting ready" }
+      },
+      {
+        "time": "06:30 AM",
+        "title": { "mr": "प्रार्थना व योगासने", "en": "Morning Prayer & Yoga" },
+        "detail": { "mr": "सामूहिक प्रार्थना, देशभक्तीपर गीत व परिपाठ", "en": "Group prayer, yoga, and daily assembly" }
+      },
+      {
+        "time": "07:30 AM",
+        "title": { "mr": "सकाळचा अल्पोपहार", "en": "Morning Breakfast" },
+        "detail": { "mr": "पौष्टिक नाश्ता आणि चहा/दूध", "en": "Nutritious breakfast as per weekly menu" }
+      },
+      {
+        "time": "09:30 AM – 04:00 PM",
+        "title": { "mr": "शालेय तास व दुपारचे भोजन", "en": "Classes & Mid-Day Meal" },
+        "detail": { "mr": "नियमित वर्ग, प्रयोगशाळा/उपक्रम आणि मध्यान्ह भोजन", "en": "Regular classes, activities, and hot lunch" }
+      },
+      {
+        "time": "04:30 PM – 05:30 PM",
+        "title": { "mr": "क्रीडा व मैदानी खेळ", "en": "Sports & Physical Activity" },
+        "detail": { "mr": "खो-खो, कबड्डी, व्हॉलीबॉल आणि मैदानी खेळ", "en": "Outdoor games and supervised recreation" }
+      },
+      {
+        "time": "06:00 PM – 07:30 PM",
+        "title": { "mr": "संध्याकाळचा अभ्यास (स्वाध्याय)", "en": "Evening Study Hour" },
+        "detail": { "mr": "शिक्षकांच्या मार्गदर्शनाखाली गृहपाठ व उजळणी", "en": "Supervised homework and revision" }
+      },
+      {
+        "time": "07:30 PM – 08:30 PM",
+        "title": { "mr": "रात्रीचे भोजन व प्रार्थना", "en": "Dinner & Evening Prayer" },
+        "detail": { "mr": "गरम व ताजे रात्रीचे जेवण आणि दैनंदिन हजेरी", "en": "Fresh dinner and night roll call" }
+      },
+      {
+        "time": "09:30 PM",
+        "title": { "mr": "विश्रांती वेळ", "en": "Lights Out & Rest" },
+        "detail": { "mr": "सर्व विद्यार्थ्यांसाठी शांत झोपेची वेळ", "en": "Quiet rest period for all resident students" }
+      }
+    ],
+    "welfareCards": [
+      {
+        "title": { "mr": "पिण्याचे पाणी व स्वच्छता", "en": "Drinking Water & Sanitation" },
+        "text": {
+          "mr": "[PLACEHOLDER: शुद्ध पिण्याचे पाणी (RO/फिल्टर), स्वच्छ शौचालये, स्नानगृहे आणि नियमित स्वच्छता तपासणीबाबत माहिती लिहा.]",
+          "en": "[PLACEHOLDER: Add details on safe drinking water (RO/filter), clean separate washrooms, and regular sanitation checks.]"
+        }
+      },
+      {
+        "title": { "mr": "प्रथमोपचार व आरोग्य सेवा", "en": "First-Aid & PHC Medical Tie-Up" },
+        "text": {
+          "mr": "[PLACEHOLDER: शाळेतील प्रथमोपचार पेटी, जवळचे प्राथमिक आरोग्य केंद्र (PHC) नाव व अंतर, तसेच नियमित आरोग्य तपासणी माहिती.]",
+          "en": "[PLACEHOLDER: Add first-aid availability, nearest Primary Health Centre (PHC) name/distance, and routine health checkup schedule.]"
+        }
+      },
+      {
+        "title": { "mr": "शिष्यवृत्ती व शासकीय योजना", "en": "Scholarships & Govt. Welfare Schemes" },
+        "text": {
+          "mr": "पात्र आदिवासी विद्यार्थ्यांना शासकीय नियमांनुसार निवास, भोजन, गणवेश, पाठ्यपुस्तके आणि शिष्यवृत्ती योजनांसाठी शाळा कार्यालय मार्गदर्शन करते. [PLACEHOLDER: विशिष्ट योजना किंवा अर्जाच्या मुदती जोडा.]",
+          "en": "The school office guides eligible tribal students regarding hostel meals, uniforms, textbooks, and government scholarship schemes. [PLACEHOLDER: Add specific scheme names or deadlines.]"
+        }
+      }
+    ]
+  },
+  "admissions": {
+    "kicker": { "mr": "ऑफलाइन प्रवेश प्रक्रिया", "en": "Walk-In Admission Process" },
+    "title": { "mr": "प्रवेश व आवश्यक कागदपत्रे", "en": "Admissions & Documents" },
+    "eligibilityTitle": { "mr": "पात्रता व प्रवेश पद्धत", "en": "Eligibility & How to Apply" },
+    "eligibilityText": {
+      "mr": "शाळेतील प्रवेश प्रक्रिया पूर्णपणे ऑफलाइन (प्रत्यक्ष भेट देऊन) पार पडते. कोणतीही ऑनलाइन पेमेंट सुविधा नाही. [PLACEHOLDER: पात्रता अटी, वयोमर्यादा आणि प्राधान्य निकष येथे लिहा.]",
+      "en": "Admissions are conducted strictly offline (walk-in at the school office). There is no online payment gateway. [PLACEHOLDER: Add eligibility criteria, age limits, and priority norms.]"
+    },
+    "steps": [
+      {
+        "title": { "mr": "१. कार्यालयात प्रत्यक्ष भेट", "en": "1. Visit the School Office" },
+        "text": {
+          "mr": "पालकांनी विद्यार्थ्यासोबत कार्यालयीन वेळेत शाळेस भेट देऊन प्रवेश अर्ज घ्यावा.",
+          "en": "Parents/guardians visit the school office with the student during office hours to collect the admission form."
+        }
+      },
+      {
+        "title": { "mr": "२. कागदपत्रांची पडताळणी", "en": "2. Document Verification" },
+        "text": {
+          "mr": "खालील यादीनुसार मूळ कागदपत्रे व झेरॉक्स प्रती कार्यालयात तपासणीसाठी सादर कराव्यात.",
+          "en": "Submit photocopies along with original documents listed below for verification."
+        }
+      },
+      {
+        "title": { "mr": "३. प्रवेश निश्चिती व वसतिगृह नोंदणी", "en": "3. Confirmation & Hostel Allocation" },
+        "text": {
+          "mr": "निवड झालेल्या विद्यार्थ्यांची यादी सूचना फलकावर प्रसिद्ध केली जाईल व वसतिगृह प्रवेश पूर्ण केला जाईल.",
+          "en": "Selected students are confirmed on the notice board and assigned hostel accommodation."
+        }
+      }
+    ],
+    "checklistTitle": { "mr": "आवश्यक कागदपत्रांची यादी (प्रिंट करण्यायोग्य)", "en": "Required Document Checklist (Printable)" },
+    "checklistSubtitle": {
+      "mr": "घरातून निघण्यापूर्वी प्रत्येक कागदपत्राची खात्री करून खूण करा. प्रिंट बटणावर क्लिक करून ही यादी A4 कागदावर प्रिंट करू शकता.",
+      "en": "Tick off each item before traveling to the school. Click Print Checklist for a clean A4 handout."
+    },
+    "printChecklistBtn": { "mr": "यादी प्रिंट करा (A4)", "en": "Print Checklist (A4)" },
+    "resetChecklistBtn": { "mr": "खुणा पुसा", "en": "Clear Checks" },
+    "checklistProgress": { "mr": "तयार कागदपत्रे:", "en": "Documents ready:" },
+    "checklist": [
+      {
+        "id": "doc-caste",
+        "mr": "जात / आदिवासी जमात प्रमाणपत्र (सक्षम अधिकाऱ्याकडील मूळ व झेरॉक्स)",
+        "en": "Caste / Tribe Certificate (original + photocopy from competent authority)"
+      },
+      {
+        "id": "doc-domicile",
+        "mr": "रहिवासी / अधिवास प्रमाणपत्र (Domicile / Residence Certificate)",
+        "en": "Domicile / Residence Certificate"
+      },
+      {
+        "id": "doc-aadhaar",
+        "mr": "विद्यार्थ्याचे आधार कार्ड (आणि पालकांचे आधार कार्ड प्रत)",
+        "en": "Student Aadhaar Card (and copy of parent/guardian Aadhaar)"
+      },
+      {
+        "id": "doc-lc",
+        "mr": "मागील शाळेचा सोडल्याचा दाखला (LC / TC) व गुणपत्रिका",
+        "en": "Previous School Leaving / Transfer Certificate (LC / TC) & Marksheet"
+      },
+      {
+        "id": "doc-photos",
+        "mr": "अलीकडील पासपोर्ट आकाराची 4 रंगीत छायाचित्रे",
+        "en": "4 recent passport-size color photographs"
+      },
+      {
+        "id": "doc-bank",
+        "mr": "विद्यार्थ्याच्या नावे बँक पासबुक प्रत (शिष्यवृत्तीसाठी, असल्यास)",
+        "en": "Student's Bank Passbook copy (for scholarship, if applicable)"
+      },
+      {
+        "id": "doc-income",
+        "mr": "उत्पन्न दाखला / रेशन कार्ड प्रत (आवश्यक असल्यास)",
+        "en": "Income Certificate / Ration Card copy (if required)"
+      },
+      {
+        "id": "doc-health",
+        "mr": "आरोग्य तपासणी किंवा लसीकरण नोंद (असल्यास)",
+        "en": "Basic health checkup or immunization record (if available)"
+      }
+    ],
+    "visitingTitle": { "mr": "पालक भेट व विद्यार्थ्यांना ने-आण करण्याच्या वेळा", "en": "Guardian Visiting & Pickup Hours" },
+    "visitingNote": {
+      "mr": "दुर्गम गावांतून येणाऱ्या पालकांची गैरसोय होऊ नये म्हणून कृपया खालील वेळांचे पालन करा:",
+      "en": "To avoid wasted trips from remote villages, please plan visits within the hours below:"
+    },
+    "visitingRows": [
+      {
+        "label": { "mr": "साप्ताहिक / मासिक पालक भेट", "en": "Regular Parent Visiting" },
+        "value": { "mr": "[PLACEHOLDER: दर रविवारी / महिन्याच्या पहिल्या रविवारी स. 10:00 ते दु. 2:00]", "en": "[PLACEHOLDER: Every Sunday / 1st Sunday, 10:00 AM – 2:00 PM]" }
+      },
+      {
+        "label": { "mr": "प्रवेश व कार्यालयीन कामकाज", "en": "Admission & Office Hours" },
+        "value": { "mr": "[PLACEHOLDER: सोमवार ते शनिवार स. 10:00 ते दु. 4:00 (शासकीय सुट्ट्या वगळता)]", "en": "[PLACEHOLDER: Mon – Sat, 10:00 AM – 4:00 PM (excl. public holidays)]" }
+      },
+      {
+        "label": { "mr": "सुट्टीसाठी विद्यार्थ्यांना नेणे/आणणे", "en": "Holiday Pickup & Drop-off" },
+        "value": { "mr": "[PLACEHOLDER: केवळ पालक/नोंदणीकृत नातेवाईक ओळखपत्रासह स. 9:00 ते दु. 4:00]", "en": "[PLACEHOLDER: Only registered guardians with ID, 9:00 AM – 4:00 PM]" }
+      }
+    ]
+  },
+  "notices": {
+    "kicker": { "mr": "अधिकृत माहिती व छायाचित्रे", "en": "Official Updates & Photos" },
+    "title": { "mr": "सूचना फलक व गॅलरी", "en": "Notices & Gallery" },
+    "filters": {
+      "all": { "mr": "सर्व", "en": "All" },
+      "admissions": { "mr": "प्रवेश", "en": "Admissions" },
+      "exams": { "mr": "परीक्षा", "en": "Exams" },
+      "holidays": { "mr": "सुट्ट्या", "en": "Holidays" },
+      "circulars": { "mr": "परिपत्रके", "en": "Official Circulars" }
+    },
+    "printBoardBtn": { "mr": "सूचना फलक प्रिंट करा", "en": "Print Notice Board" },
+    "printSingleBtn": { "mr": "प्रिंट", "en": "Print" },
+    "downloadPdfLabel": { "mr": "PDF परिपत्रक (लवकरच)", "en": "PDF Circular (Soon)" },
+    "downloadPdfActive": { "mr": "PDF डाउनलोड करा", "en": "Download PDF" },
+    "emptyState": {
+      "mr": "या वर्गामध्ये सध्या कोणतीही सूचना उपलब्ध नाही.",
+      "en": "No notices currently available in this category."
+    },
+    "items": [
+      {
+        "id": "notice-01",
+        "category": "admissions",
+        "date": "2026-06-01",
+        "pinned": true,
+        "title": {
+          "mr": "[PLACEHOLDER: शैक्षणिक वर्ष 2026–27 प्रवेश सूचना]",
+          "en": "[PLACEHOLDER: Academic Year 2026–27 Admission Notice]"
+        },
+        "summary": {
+          "mr": "नवीन शैक्षणिक वर्षासाठी प्रवेश प्रक्रिया सुरू होत आहे. इच्छुक पालकांनी आवश्यक कागदपत्रांसह शाळा कार्यालयात प्रत्यक्ष संपर्क साधावा.",
+          "en": "Admissions for the new academic year are opening. Interested parents should visit the school office in person with all required documents."
+        },
+        "pdfUrl": ""
+      },
+      {
+        "id": "notice-02",
+        "category": "exams",
+        "date": "2026-10-15",
+        "pinned": false,
+        "title": {
+          "mr": "[PLACEHOLDER: प्रथम सत्र / घटक चाचणी परीक्षा वेळापत्रक]",
+          "en": "[PLACEHOLDER: First Term / Unit Test Examination Schedule]"
+        },
+        "summary": {
+          "mr": "इयत्तावार परीक्षेचे सविस्तर वेळापत्रक लवकरच येथे व शाळेच्या सूचना फलकावर प्रसिद्ध केले जाईल.",
+          "en": "The detailed class-wise exam timetable will be published here and on the school notice board shortly."
+        },
+        "pdfUrl": ""
+      },
+      {
+        "id": "notice-03",
+        "category": "holidays",
+        "date": "2026-11-01",
+        "pinned": false,
+        "title": {
+          "mr": "[PLACEHOLDER: दिवाळी / वार्षिक सुट्टी यादी व शाळा सुरू होण्याची तारीख]",
+          "en": "[PLACEHOLDER: Diwali / Annual Holiday List & Reopening Date]"
+        },
+        "summary": {
+          "mr": "सुट्टीच्या काळात विद्यार्थ्यांना नेण्यासाठी व परत आणण्यासाठी नोंदणीकृत पालकांनी ओळखपत्र सोबत आणावे.",
+          "en": "Registered guardians must carry valid ID when picking up or dropping off resident students for vacations."
+        },
+        "pdfUrl": ""
+      },
+      {
+        "id": "notice-04",
+        "category": "circulars",
+        "date": "2026-07-10",
+        "pinned": false,
+        "title": {
+          "mr": "[PLACEHOLDER: पालक सभा व विद्यार्थी आरोग्य तपासणी परिपत्रक]",
+          "en": "[PLACEHOLDER: Parent-Teacher Meeting & Health Checkup Circular]"
+        },
+        "summary": {
+          "mr": "आगामी पालक सभेची तारीख व प्राथमिक आरोग्य केंद्रामार्फत होणाऱ्या तपासणीची माहिती येथे अद्ययावत केली जाईल.",
+          "en": "Details of the upcoming parent-teacher meeting and PHC health checkup camp will be updated here."
+        },
+        "pdfUrl": ""
+      }
+    ],
+    "galleryTitle": { "mr": "शाळा गॅलरी", "en": "School Gallery" },
+    "gallerySubtitle": {
+      "mr": "इंटरनेट डेटा वाचवण्यासाठी ही हलकी गॅलरी तयार केली आहे. ताजी छायाचित्रे आणि अल्बम पाहण्यासाठी आमच्या अधिकृत फेसबुक पेजला भेट द्या.",
+      "en": "A lightweight gallery designed to save mobile data. Visit our official Facebook page for live updates and full photo albums."
+    },
+    "galleryItems": [
+      {
+        "title": { "mr": "शाळेची इमारत व परिसर", "en": "School Campus & Building" },
+        "caption": { "mr": "[PLACEHOLDER: assets/images/campus.jpg जोडा]", "en": "[PLACEHOLDER: Add assets/images/campus.jpg]" },
+        "imageUrl": ""
+      },
+      {
+        "title": { "mr": "वर्गखोल्या व अध्ययन", "en": "Classrooms & Learning" },
+        "caption": { "mr": "[PLACEHOLDER: assets/images/classroom.jpg जोडा]", "en": "[PLACEHOLDER: Add assets/images/classroom.jpg]" },
+        "imageUrl": ""
+      },
+      {
+        "title": { "mr": "वसतिगृह व भोजनगृह", "en": "Hostel & Dining Hall" },
+        "caption": { "mr": "[PLACEHOLDER: assets/images/hostel.jpg जोडा]", "en": "[PLACEHOLDER: Add assets/images/hostel.jpg]" },
+        "imageUrl": ""
+      },
+      {
+        "title": { "mr": "क्रीडा व सांस्कृतिक कार्यक्रम", "en": "Sports & Cultural Events" },
+        "caption": { "mr": "[PLACEHOLDER: assets/images/events.jpg जोडा]", "en": "[PLACEHOLDER: Add assets/images/events.jpg]" },
+        "imageUrl": ""
+      }
+    ]
+  },
+  "contact": {
+    "kicker": { "mr": "पारदर्शकता व संपर्क", "en": "Transparency & Reach Us" },
+    "title": { "mr": "अनुपालन व संपर्क", "en": "Disclosures & Contact" },
+    "disclosuresTitle": { "mr": "अनिवार्य / ट्रस्ट माहिती तक्ता", "en": "Mandatory & Trust Disclosures" },
+    "disclosuresHeaders": {
+      "item": { "mr": "तपशील", "en": "Disclosure Item" },
+      "value": { "mr": "माहिती / क्रमांक", "en": "Details / Number" }
+    },
+    "disclosures": [
+      {
+        "item": { "mr": "ट्रस्ट नोंदणी क्रमांक", "en": "Trust Registration Number" },
+        "value": { "mr": "[PLACEHOLDER: F-XXXXX]", "en": "[PLACEHOLDER: F-XXXXX]" }
+      },
+      {
+        "item": { "mr": "शाळा UDISE कोड", "en": "School UDISE Code" },
+        "value": { "mr": "[PLACEHOLDER: 27XXXXXXXXX]", "en": "[PLACEHOLDER: 27XXXXXXXXX]" }
+      },
+      {
+        "item": { "mr": "मान्यता व संलग्नता आदेश", "en": "Recognition / Affiliation Order" },
+        "value": { "mr": "[PLACEHOLDER: शासन आदेश क्र. व दिनांक]", "en": "[PLACEHOLDER: Govt. Order No. & Date]" }
+      },
+      {
+        "item": { "mr": "इमारत व अग्निसुरक्षा प्रमाणपत्र", "en": "Building & Fire Safety Certificates" },
+        "value": { "mr": "[PLACEHOLDER: प्रमाणपत्र क्रमांक / वैधता दिनांक]", "en": "[PLACEHOLDER: Certificate No. / Validity Date]" }
+      },
+      {
+        "item": { "mr": "शिक्षक व शिक्षकेतर कर्मचारी संख्या", "en": "Teaching & Non-Teaching Staff Overview" },
+        "value": { "mr": "[PLACEHOLDER: एकूण शिक्षक: __ | वसतिगृह/इतर कर्मचारी: __]", "en": "[PLACEHOLDER: Total Teachers: __ | Hostel/Support Staff: __]" }
+      },
+      {
+        "item": { "mr": "तक्रार निवारण व बाल सुरक्षा हेल्पलाइन", "en": "Grievance & Child Safety Helpline" },
+        "value": { "mr": "[PLACEHOLDER: संपर्क क्र. | चाइल्डलाइन 1098]", "en": "[PLACEHOLDER: School Contact | Childline 1098]" }
+      }
+    ],
+    "cardTitle": { "mr": "संपर्क तपशील", "en": "Contact Details" },
+    "addressLabel": { "mr": "पूर्ण पत्ता", "en": "Full Address" },
+    "address": {
+      "mr": "ठाकरे आदिवासी आश्रम शाळा, [PLACEHOLDER: गाव / पोस्ट], ता. [PLACEHOLDER: तालुका], जि. [PLACEHOLDER: जिल्हा], महाराष्ट्र - [PLACEHOLDER: पिनकोड]",
+      "en": "Thakre Aadiwasi Aashram Shala, [PLACEHOLDER: Village / Post], Tal. [PLACEHOLDER: Tehsil], Dist. [PLACEHOLDER: District], Maharashtra - [PLACEHOLDER: PIN Code]"
+    },
+    "landmarkLabel": { "mr": "जवळची खूण / पोहोचण्याचा मार्ग", "en": "Rural Landmark & Directions" },
+    "landmark": {
+      "mr": "[PLACEHOLDER: सर्वात जवळचा बस स्टॉप / रेल्वे स्थानक व अंदाजे अंतर (कि.मी.) येथे लिहा]",
+      "en": "[PLACEHOLDER: Add nearest bus stop / railway station and approximate distance in km]"
+    },
+    "phoneLabel": { "mr": "थेट दूरध्वनी संपर्क", "en": "Direct Phone Call" },
+    "phoneDisplay": "[PLACEHOLDER: +91 98XXX XXXXX]",
+    "phoneHref": "+910000000000",
+    "secondaryPhoneLabel": { "mr": "कार्यालयीन पर्यायी क्रमांक", "en": "Alternate Office Number" },
+    "secondaryPhoneDisplay": "[PLACEHOLDER: +91 94XXX XXXXX]",
+    "secondaryPhoneHref": "+910000000001",
+    "whatsappLabel": { "mr": "व्हॉट्सॲपवर चौकशी करा", "en": "WhatsApp Inquiry" },
+    "whatsappNumber": "910000000000",
+    "whatsappMessage": {
+      "mr": "नमस्कार, मला ठाकरे आदिवासी आश्रम शाळेतील प्रवेश व माहितीबाबत चौकशी करायची आहे.",
+      "en": "Hello, I would like to inquire about admissions and details for Thakre Aadiwasi Aashram Shala."
+    },
+    "officeHoursLabel": { "mr": "कार्यालयीन वेळ", "en": "Office Hours" },
+    "officeHours": {
+      "mr": "[PLACEHOLDER: सोमवार ते शनिवार, स. 10:00 ते दु. 4:00]",
+      "en": "[PLACEHOLDER: Monday to Saturday, 10:00 AM – 4:00 PM]"
+    },
+    "mapTitle": { "mr": "स्थान नकाशा (डेटा बचत मोड)", "en": "Location Map (Data-Saver Mode)" },
+    "mapDescription": {
+      "mr": "वेबसाइट जलद लोड होण्यासाठी नकाशा आपोआप लोड केला जात नाही. नकाशा पाहण्यासाठी खालील बटणावर क्लिक करा.",
+      "en": "To keep the site fast on mobile networks, the map loads only when you tap the button below."
+    },
+    "loadMapBtn": { "mr": "नकाशा लोड करा", "en": "Load Map" },
+    "openExternalMapBtn": { "mr": "Google Maps वर दिशा पहा", "en": "Open in Google Maps" },
+    "mapEmbedUrl": "https://www.openstreetmap.org/export/embed.html?bbox=72.8%2C18.9%2C79.0%2C21.5&layer=mapnik",
+    "mapExternalUrl": "https://www.google.com/maps/search/?api=1&query=Thakre+Aadiwasi+Aashram+Shala+Maharashtra"
+  }
+}
